@@ -1,0 +1,163 @@
+
+
+@media screen and (min-width: 460px) {
+
+    .parent {
+        display: grid;
+        grid-template-columns: repeat(2, 50%);
+        grid-template-areas:
+            "rotary rotary"
+            "iphone iphone"
+            "keyboard games"
+            "imac imac"
+            "connect popular"
+            "ex popular"
+            "much much"
+            "tv tv";
+    }
+
+    .Iphone {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    
+    .Iphone .Iphone__Content {
+    width: 30%;
+    }
+    .Iphone h3 {
+        line-height: 32px;
+    }
+
+
+    .Imac {
+        display: flex;
+        justify-content: space-around;
+        padding-bottom: 0;
+        padding-inline: 4%;
+    }
+
+    .Imac .Imac_Content {
+        width: 50%;
+        margin-bottom: 0;
+        justify-content: space-between;
+    }
+    .Imac .Imac_Content img {
+        /* position: relative; */
+        left: -83%;
+        width: 130%;
+        margin-top: 20px;
+    }
+    .Imac .Imac_Text {
+        width: 40%;
+    }
+
+    .Keyboard {
+        width: 100%;
+    }
+
+    .Games {
+        width: 100%;
+    }
+    .Connect {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Experience h3 {
+        margin-top: 82px;
+    }
+    .ex__container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+
+@media screen and (min-width: 993px) {
+    .parent {
+        display: grid;
+        grid-template-columns: repeat(4, 25%);
+        grid-template-areas: 
+        "iphone iphone rotary rotary"
+        "keyboard imac imac popular"
+        "games ex ex popular"
+        "connect much tv tv";
+    }
+
+    .Iphone {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        column-gap: 40px;
+        padding-top: 0;
+        padding-inline: 30px;
+    }
+
+    .Iphone img {
+        width: 249px;
+    }
+    .rotary {
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        align-items: center;
+        text-align: center;
+    }
+    .rotary h1 {
+        font-size: 48px;
+    }
+    .Imac {
+        display: flex;
+        justify-content: space-around;
+        overflow: hidden;
+        padding: 68px 10%;
+        padding-bottom: 0;
+        
+    }
+    .Imac .Imac_Content img {
+        left: -140%;
+        width: 222%;
+        max-width: none;
+        margin-top: 42px;
+    }
+
+    .Connect {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    .Vision {
+        flex-direction: row;
+        justify-content: space-around;
+        padding-inline: 5%;
+        
+    }
+    .Vision img {
+        position: relative;
+        left: -10%;
+    }
+    .Vision h3 {
+        width: 34%;
+    }
+    .Much__Experience {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+    }
+    .ex__container {
+        width: 200%;
+    } 
+}
+
+
+/* done */

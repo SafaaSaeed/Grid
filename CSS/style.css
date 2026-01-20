@@ -1,0 +1,488 @@
+/* Start general */
+
+
+:root {
+    --Font-Arvo: "Arvo", serif;;
+    --Font-Open-Sans: "Open Sans", sans-serif;
+    --Font-Montserrat: "Montserrat", sans-serif;
+    --Grayed-Color: #9FA3A7;
+
+}
+
+*{
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+.Section__Padding {
+    padding: 50px 5px;
+}
+
+body {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--Font-Arvo);
+}
+
+img {
+    width: 100%;
+}
+
+/* end general */
+
+.rotary {
+    background-color: #202121;
+    text-align: center;
+    padding-inline: 0;
+    grid-area: rotary;
+}
+
+.rotary h1 {
+    font-size: 32.4px;
+    font-weight: 400;
+    color: white;
+    line-height: 1.5;
+    margin: 20px 0 10px;
+}
+
+.rotary  span,
+.Iphone span {
+    color: var(--Grayed-Color);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-family: var(--Font-Montserrat);
+}
+
+.rotary a {
+    font-family: var(--Font-Open-Sans);
+    font-size: 14px;
+    font-weight: 400;
+    color: RGB(39, 185, 194);
+    text-decoration: underline;
+}
+
+.Iphone {
+    background-color: #121212;
+    padding: 40px 20px 0;
+    grid-area: iphone;
+}
+
+.Iphone p {
+    font-weight: 400;
+    color: var(--Grayed-Color);
+    font-size: 14px;
+    font-family: var(--Font-Montserrat);
+}
+
+.Iphone h3 {
+    font-family: "Arvo", serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: white;
+    line-height: 1.9;
+    margin: 20px 0 10px;
+}
+
+.Iphone .Iphone__Content {
+    width: 90%;
+}
+
+.Iphone .img {
+    width: 249px;
+    height: 345px;
+    margin-top: 40px;
+    margin-inline: auto;
+}
+
+.Keyboard {
+    background-color: #F05638;
+    padding: 40px 0;
+    text-align: center;
+    grid-area: keyboard;
+    /* z-index: 999; */
+}
+
+.Keyboard  h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    font-family: var(--Font-Arvo);
+    width: 35%;
+    margin-top: 10px;
+    margin-inline: auto;
+}
+
+.Keyboard a,
+.Games a {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    color: #ffc80a;
+    margin-top: 20px;
+    font-family: var(--Font-Open-Sans);
+}
+
+.Keyboard a .arrow,
+.Games a .arrow  {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.Games {
+    background-color: #202121;
+    padding: 30px 0;
+    text-align: center;
+    grid-area: games;
+}
+
+.Games img {
+    width: 248px;
+    vertical-align: middle;
+    position: relative;
+    left: -7%;
+}
+.Games h3 {
+    font-size: 22px;
+    font-weight: 400;
+    font-family: var(--Font-Arvo);
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    width: 35%;
+    text-align: center;
+    margin-inline: auto;
+    line-height: 32px;
+}
+
+.Games a {
+    color: #27b9c2;
+}
+
+
+.Imac {
+    background-color: #121212;
+    padding: 68px 13.5px 50px 13.5px;
+    grid-area: imac;
+    /* z-index: 99; */
+}
+
+.Imac .Imac_Content {
+    width: 100%;
+    margin-bottom: 34px;
+}
+
+.Imac .Imac_Content p {
+    color: var(--Grayed-Color);
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--Font-Montserrat);
+    line-height: 20px;
+    letter-spacing: 2px;
+}
+
+.Imac .Imac_Content h3 {
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: var(--Font-Arvo);
+    margin-top: 10px;
+    line-height: 32px;
+    margin-bottom: 0;
+}
+
+.Imac .Imac_Content img {
+    position: relative;
+    left: -115%;
+    width: 200%;
+    vertical-align: middle;
+    margin-top: 40px;
+}
+
+.Imac .Imac_Text .Grey_Text {
+    color: var(--Grayed-Color);
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--Font-Open-Sans);
+    line-height: 26px;
+}
+
+.Imac .Imac_Text a {
+    display: inline-block;
+    color: #27b9c2;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--Font-Open-Sans);
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+.Imac .Imac_Text a .arrow {
+    font-size: 16px;
+}
+
+
+.Connect {
+    background-color: #38D5Fa;
+    text-align: center;
+    grid-area: connect;
+}
+
+.Connect .Connect__Content {
+    background-color: #35cfed;
+    width: 240px;
+    height: 240px;
+    padding: 0 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50%;
+    margin-inline: auto;
+}
+
+.Connect .Connect__Content img {
+    width: 43.5px;
+}
+
+.Connect .Connect__Content h3 {
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: var(--Font-Arvo);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+            
+
+
+.Experience .ex__container {
+    background-color: #93b6b7;
+    padding-top: 30px;
+    position: relative;
+    background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-repeat: no-repeat;
+    background-size: 80%;
+    background-position: 50% 100%;
+    grid-area: ex;
+    height: 100%;
+}
+
+.Experience .Better {
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    background-color: #fa684f;
+    padding: 0 10px;
+    color: white;
+    border-radius: 5px;
+    font-size: 8px;
+    font-weight: 700;
+    font-family: var(--Font-Open-Sans);
+    line-height: 20px;
+    letter-spacing: 2px;
+}
+
+.Experience h3{
+    width: 280px;
+    margin: auto;
+    padding: 31px 0;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: var(--Font-Arvo);
+    line-height: 32px;
+    color: white;
+    text-align: center;
+}
+
+.Experience img {
+    position: relative;
+    left: -7%;
+    display: inline-block;
+    width: 90%;
+    vertical-align: middle;
+}
+
+
+
+.Icloud {
+    background-color: #8f76bc;
+    padding: 30px 5% 70px;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    grid-area: popular;
+    overflow: hidden;
+}
+
+.Icloud .Circle {
+    background-color: #8166b0;
+    width: 373px;
+    height: 373px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Icloud .Circle img {
+    display: inline-block;
+    width: 239px;
+    margin-top: 20px;
+    position: relative;
+    left: -8px;
+    vertical-align: middle;
+}
+
+.Icloud .Circle .popular {
+    padding: 2px 13px 1px 30px;
+    background-color: hsla(0, 0%, 100%, .08);
+    border-radius: 60px;
+    font-size: 10px;
+    font-weight: 400;
+    font-family: var(--Font-Open-Sans);
+    letter-spacing: 2.4px;
+    line-height: 23px;
+    background-image: url(../images/5bc2f42d5a5ed9663e707e7d_Shape.png);
+    background-size: 12px;
+    background-repeat: no-repeat;
+    background-position: 11px 50%;
+}
+
+.Icloud .Circle .meet {
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--Font-Montserrat);
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.Icloud h2 {
+    font-size: 32px;
+    font-weight: bold;
+    font-family: var(--Font-Arvo);
+    line-height: 36px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.Icloud .Circle__Text {
+    width: 80%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: var(--Font-Open-Sans);
+    line-height: 26px;
+    margin-inline: auto;
+}
+
+.Icloud a {
+    width: 158px;
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background-color: #ffc80a;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--Font-Open-Sans);
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+    display: inline-block;
+    margin-inline: auto;
+}
+
+.Much__Experience {
+    background-color: #202121;
+    padding: 30px 0;
+    text-align: center;
+    color: white;
+    grid-area: much;
+}
+
+.Much__Experience .Popular {
+    background-color: #7bc424;
+    padding: 0 10px;
+    font-size: 8px;
+    font-weight: 700;
+    font-family: var(--Font-Open-Sans);
+    letter-spacing: 2px;
+    width: 71.78px;
+    height: 20px;
+    border-radius: 5px;
+    margin-inline: auto;
+    text-transform: uppercase;
+    
+}
+
+.Much__Experience .Popular p {
+    display: inline-block;
+    margin-top: 3.5px;
+}
+
+.Much__Experience h3 {
+    width: 70%;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: var(--Font-Arvo);
+    line-height: 36px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-inline: auto;
+}
+
+.Vision {
+    background-color: #2C2C2C;
+    padding: 0 17px 30px 17px;
+    display: flex;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    grid-area: tv;
+}
+
+.Vision img {
+    width: 271px;
+    position: relative;
+    left: -15%;
+    margin-bottom: -7%;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.Vision h3 {
+    font-size: 22px;
+    font-weight: 400;
+    font-family: var(--Font-Arvo);
+    line-height: 32px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* done */
